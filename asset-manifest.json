@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.a79acf57.css",
-    "main.js": "/static/js/main.076cc4d2.js",
+    "main.js": "/static/js/main.357c3a28.js",
     "static/js/453.aac68abc.chunk.js": "/static/js/453.aac68abc.chunk.js",
     "static/media/planche.mov": "/static/media/planche.2b5328f7bae85ab392a2.mov",
     "static/media/estore-ecoop-slides.pdf": "/static/media/estore-ecoop-slides.7a2e8962ccf41b6778f3.pdf",
@@ -12,11 +12,11 @@
     "static/media/exli-fse-slides.pdf": "/static/media/exli-fse-slides.35b74e5f1a620a3e4ce9.pdf",
     "static/media/ogo-icse-slides.pdf": "/static/media/ogo-icse-slides.01fc5150b38e254d51cb.pdf",
     "static/media/weighted_bar_pullover.mp4": "/static/media/weighted_bar_pullover.fc1c366ba4580dcb5a12.mp4",
+    "static/media/selfie3.png": "/static/media/selfie3.f44cf9d9ce34b8d9b470.png",
     "static/media/backlever_intro.mp4": "/static/media/backlever_intro.ed1c9c152744194d4702.mp4",
     "static/media/weighted_ring_stand.mp4": "/static/media/weighted_ring_stand.6b6c44177de2e660d656.mp4",
     "static/media/prex-lmpl-slides.pdf": "/static/media/prex-lmpl-slides.7d0bedf809fbd72499fb.pdf",
     "static/media/emsca-iceaa.png": "/static/media/emsca-iceaa.b46ec3a987e9c8e09486.png",
-    "static/media/photo.png": "/static/media/photo.fb5475f2bffd796abb5e.png",
     "static/media/vul-toes.png": "/static/media/vul-toes.576f80a11f740f98b633.png",
     "static/media/vul-cicc.png": "/static/media/vul-cicc.f668e4f19f3535be6599.png",
     "static/media/mgql-oopsla.png": "/static/media/mgql-oopsla.fadf301ad92e788b3467.png",
@@ -34,11 +34,11 @@
     "static/media/estore-ecoop.png": "/static/media/estore-ecoop.579f5d648f30238c0cab.png",
     "index.html": "/index.html",
     "main.a79acf57.css.map": "/static/css/main.a79acf57.css.map",
-    "main.076cc4d2.js.map": "/static/js/main.076cc4d2.js.map",
+    "main.357c3a28.js.map": "/static/js/main.357c3a28.js.map",
     "453.aac68abc.chunk.js.map": "/static/js/453.aac68abc.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a79acf57.css",
-    "static/js/main.076cc4d2.js"
+    "static/js/main.357c3a28.js"
   ]
 }
